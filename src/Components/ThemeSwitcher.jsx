@@ -6,7 +6,7 @@ const themeOptions = [
   { id: "neumorphism", label: "Neumorphism" },
   { id: "bento-ui", label: "Bento UI" },
   { id: "claymorphism", label: "Claymorphism" },
-  { id: "auror-ui", label: "Auror UI" },
+  { id: "aurora-ui", label: "Aurora UI" },
   { id: "liquid-glass", label: "Liquid Glass" },
   { id: "brutalism", label: "Brutalism" },
   { id: "minimalism", label: "Minimalism" },

@@ -4,6 +4,7 @@ import "./App.css";
 import { Home } from "./Pages/home";
 import { BentoHome } from "./Components/bentoHome";
 import { ClayHome } from "./Components/clayHome";
+import { AuroraHome } from "./Components/auroraHome";
 import { ThemeSwitcher } from "./Components/themeSwitcher";
 
 const themes = [
@@ -42,7 +43,9 @@ function App() {
       <div className="background"></div>
       <div className="background1"></div>
       <div className="background2"></div>
-      {theme === "claymorphism" ? (
+      {theme === "aroura-ui" ? (
+        <AuroraHome />
+      ) : theme === "claymorphism" ? (
         <ClayHome />
       ) : theme === "bento-ui" ? (
         <BentoHome />
