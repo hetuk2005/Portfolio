@@ -12,7 +12,7 @@ const themes = [
   "neumorphism",
   "bento-ui",
   "claymorphism",
-  "auror-ui",
+  "aroura-ui",
   "liquid-glass",
   "brutalism",
   "minimalism",
@@ -40,7 +40,11 @@ function App() {
 
   return (
     <div className="portfolio-app" data-theme={theme}>
-      <div className="background"></div>
+      {theme === "aroura-ui" ? (
+        <div className="background background_aroura"></div>
+      ) : (
+        <div className="background"></div>
+      )}
       <div className="background1"></div>
       <div className="background2"></div>
       {theme === "aroura-ui" ? (
